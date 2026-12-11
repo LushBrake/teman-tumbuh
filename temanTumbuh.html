@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAF7F0">
+  <meta name="description"
+    content="Teman Tumbuh membantu orang tua dan pendidik menemukan kegiatan belajar menyenangkan untuk anak usia 3-8 tahun.">
+  <title>Teman Tumbuh — Belajar Seru, Tumbuh Bersama</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Lato:wght@400;700;900&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <!-- Tailwind CSS Play CDN untuk kebutuhan pembelajaran; prefix tw- mencegah bentrok dengan Bootstrap. -->
+  <script>tailwind.config = { prefix: 'tw-', corePlugins: { preflight: false } };</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top" aria-label="Navigasi utama">
+    <div class="container py-2"><a class="brand d-flex align-items-center" href="#beranda"><span
+          class="brand-mark">✿</span>teman tumbuh</a>
+      <button class="navbar-toggler" id="navToggle" type="button" aria-controls="navMenu" aria-expanded="false"
+        aria-label="Buka navigasi">
+        <span class="hamburger-line"></span><span class="hamburger-line"></span><span
+          class="hamburger-line"></span></button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3 mt-3 mt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#usia">Jelajahi Usia</a></li>
+          <li class="nav-item"><a class="nav-link" href="#belajar">Ruang Belajar</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tentang">Tentang Kami</a></li>
+          <li class="nav-item ms-lg-2"><a class="btn btn-primary btn-sm px-4" href="#belajar">Mulai belajar <span
+                aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7 hero-copy">
+            <div class="eyebrow tw-font-bold">Teman belajar di setiap langkah</div>
+            <h1>Belajar seru,<br><span>tumbuh bersama.</span></h1>
+            <p class="hero-lead">Ide kegiatan sederhana yang membantu si kecil belajar lewat bermain. Temukan aktivitas
+              yang pas untuk usia dan tahap tumbuh kembangnya.</p>
+            <div class="d-flex gap-3 flex-wrap mt-4"><a href="#usia" class="btn btn-primary">Temukan aktivitas <span
+                  aria-hidden="true">→</span></a><a href="#tentang" class="btn btn-outline-dark">Kenali Teman Tumbuh</a>
+            </div>
+            <div class="mt-4 small text-secondary">🌱 Untuk anak usia 3–8 tahun · Dibuat untuk tumbuh bersama</div>
+          </div>
+          <div class="col-lg-5">
+            <div class="hero-art">
+              <div class="float-note note-one">📚 Belajar sambil bermain</div><svg viewBox="0 0 500 430" role="img"
+                aria-label="Ilustrasi anak dan orang tua membaca bersama">
+                <ellipse cx="255" cy="373" rx="194" ry="31" fill="#dce8d9" />
+                <circle cx="249" cy="196" r="153" fill="#e5efe1" />
+                <path d="M109 345c10-86 66-123 138-123s128 37 138 123" fill="#6b9a77" />
+                <path d="M157 169c0-63 41-105 94-105s94 42 94 105v42H157z" fill="#493d35" />
+                <ellipse cx="250" cy="174" rx="78" ry="88" fill="#d99b70" />
+                <path d="M174 149c8-57 47-90 89-88 37 1 67 26 78 65-27-2-55-15-77-33-18 25-49 46-90 56"
+                  fill="#493d35" />
+                <circle cx="222" cy="173" r="5" fill="#3c332c" />
+                <circle cx="278" cy="173" r="5" fill="#3c332c" />
+                <path d="M232 199q18 16 36 0" fill="none" stroke="#9b584a" stroke-width="4" stroke-linecap="round" />
+                <path d="M184 274l65 34 66-34 45 72H137z" fill="#f4c16b" />
+                <path d="M163 337h181v25H163z" rx="8" fill="#fff" />
+                <path d="M163 337l90-19 91 19" fill="none" stroke="#c7d4c5" stroke-width="4" />
+                <path d="M125 199c-24-25-46-16-42 4 3 17 27 26 43 16m249-20c24-25 46-16 42 4-3 17-27 26-43 16"
+                  fill="#d99b70" />
+                <path d="M103 96l8 17 19 3-14 12 3 19-16-9-17 9 4-19-14-12 19-3z" fill="#f1ae69" />
+                <circle cx="382" cy="112" r="13" fill="#f1ae69" />
+                <circle cx="394" cy="264" r="8" fill="#8da98a" />
+              </svg>
+              <div class="float-note note-two">💛 Satu langkah kecil setiap hari</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" id="usia">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Mulai dari tahapnya</div>
+          <h2>Setiap usia punya cara serunya sendiri.</h2>
+          <p class="mb-0">Pilih kelompok usia untuk menemukan kegiatan yang sesuai dengan kemampuan dan rasa ingin tahu
+            anak.</p>
+        </div>
+        <div class="row g-3 g-lg-4">
+          <div class="col-md-4">
+            <article class="age-card" role="button" tabindex="0" data-age-link="3–4">
+              <div class="age-icon">🧸</div>
+              <h3>Usia 3–4 tahun</h3>
+              <p>Kenali warna, bentuk, suara, dan gerak lewat permainan sederhana.</p><a class="card-link"
+                href="#belajar" data-age-link="3–4">Lihat aktivitas <span>→</span></a>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="age-card" role="button" tabindex="0" data-age-link="5–6">
+              <div class="age-icon">🎨</div>
+              <h3>Usia 5–6 tahun</h3>
+              <p>Asah kesiapan membaca, berhitung, dan percaya diri mencoba hal baru.</p><a class="card-link"
+                href="#belajar" data-age-link="5–6">Lihat aktivitas <span>→</span></a>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="age-card" role="button" tabindex="0" data-age-link="7–8">
+              <div class="age-icon">🚀</div>
+              <h3>Usia 7–8 tahun</h3>
+              <p>Bangun kemandirian, logika, kreativitas, dan kebiasaan belajar baik.</p><a class="card-link"
+                href="#belajar" data-age-link="7–8">Lihat aktivitas <span>→</span></a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad section-soft" id="belajar">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Ruang belajar</div>
+          <h2>Kegiatan kecil, bekal besar.</h2>
+          <p class="mb-0">Pilih bidang atau cari aktivitas. Setiap kegiatan dilengkapi tujuan, perlengkapan, dan panduan
+            singkat.</p>
+        </div>
+        <div class="d-flex flex-column flex-lg-row justify-content-between gap-3 mb-4">
+          <div class="filters" role="group" aria-label="Filter aktivitas"><button class="filter-btn active"
+              data-filter="Semua">Semua</button><button class="filter-btn" data-filter="Membaca">Membaca</button><button
+              class="filter-btn" data-filter="Berhitung">Berhitung</button><button class="filter-btn"
+              data-filter="Menulis">Menulis</button><button class="filter-btn"
+              data-filter="Bahasa">Bahasa</button><button class="filter-btn" data-filter="Karakter">Karakter</button>
+          </div><label class="search-box"><span>⌕</span><input id="searchInput" class="form-control" type="search"
+              placeholder="Cari aktivitas..." aria-label="Cari aktivitas"></label>
+        </div>
+        <div class="filters mb-4" aria-label="Filter usia"><button class="filter-btn age-filter active"
+            data-age="Semua">Semua usia</button><button class="filter-btn age-filter" data-age="3–4">3–4
+            tahun</button><button class="filter-btn age-filter" data-age="5–6">5–6 tahun</button><button
+            class="filter-btn age-filter" data-age="7–8">7–8 tahun</button></div>
+        <div class="row g-3 g-lg-4" id="activityGrid"></div>
+        <div class="empty-state mt-3" id="emptyState">Belum ada aktivitas yang cocok. Coba kata kunci atau filter
+          lainnya, ya.</div>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Ruang tumbuh</div>
+          <h2>Belajar dari banyak sisi.</h2>
+          <p class="mb-0">Anak tumbuh utuh saat punya ruang untuk mencoba, bertanya, dan berinteraksi.</p>
+        </div>
+        <div class="row g-3">
+          <div class="col-6 col-lg">
+            <article class="subject-card">
+              <div class="subject-icon">📖</div>
+              <h3>Membaca</h3>
+              <p>Kenal huruf, cerita, dan kosakata.</p>
+            </article>
+          </div>
+          <div class="col-6 col-lg">
+            <article class="subject-card">
+              <div class="subject-icon">🔢</div>
+              <h3>Berhitung</h3>
+              <p>Belajar angka dan pola di sekitar.</p>
+            </article>
+          </div>
+          <div class="col-6 col-lg">
+            <article class="subject-card">
+              <div class="subject-icon">✏️</div>
+              <h3>Menulis</h3>
+              <p>Latih motorik halus dan ekspresi.</p>
+            </article>
+          </div>
+          <div class="col-6 col-lg">
+            <article class="subject-card">
+              <div class="subject-icon">💬</div>
+              <h3>Bahasa</h3>
+              <p>Berani mendengar dan bercerita.</p>
+            </article>
+          </div>
+          <div class="col-6 col-lg">
+            <article class="subject-card">
+              <div class="subject-icon">🌻</div>
+              <h3>Karakter</h3>
+              <p>Tumbuhkan empati dan kemandirian.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad section-soft" id="tentang">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-8">
+            <div class="about-box">
+              <div class="eyebrow">Tentang Teman Tumbuh</div>
+              <h2 class="mt-3">Belajar terbaik tumbuh dari kebersamaan.</h2>
+              <p class="mt-3">Teman Tumbuh berangkat dari keyakinan bahwa setiap anak berkembang dengan iramanya
+                sendiri. Kami menghadirkan inspirasi aktivitas belajar di rumah yang mudah disiapkan, menyenangkan, dan
+                bisa dilakukan bersama orang dewasa terdekat.</p>
+              <p>Website ini dibuat sebagai teman bagi orang tua, wali, pendidik PAUD dan SD, serta pengasuh untuk
+                mendampingi anak usia 3–8 tahun dengan kegiatan yang bermakna.</p>
+              <div class="row g-3 mt-4">
+                <div class="col-6">
+                  <div class="about-stat"><strong>3–8 tahun</strong><span>Rentang usia anak</span></div>
+                </div>
+                <div class="col-6">
+                  <div class="about-stat"><strong>5 bidang</strong><span>Ruang eksplorasi</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <aside class="contact-card">
+              <div class="eyebrow" style="color:#cde2cf">Mari terhubung</div>
+              <h3 class="mt-2">Punya ide atau pertanyaan?</h3>
+              <p>Kami senang mendengar cerita dan masukan dari keluarga serta pendidik.</p>
+              <div class="mt-4">✉️ <a href="mailto:halo@temantumbuh.id">halo@temantumbuh.id</a></div>
+              <div class="mt-2">📍 Indonesia</div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container d-md-flex justify-content-between">
+      <div><a class="brand" href="#beranda"><span class="brand-mark">✿</span>teman tumbuh</a>
+        <div class="mt-2">Tumbuh bersama, satu aktivitas setiap hari. 🌱</div>
+      </div>
+      <div class="text-md-end">© <span id="year"></span> Teman Tumbuh<br>Dibuat dengan cinta untuk keluarga Indonesia.
+      </div>
+    </div>
+  </footer>
+  <div class="modal fade" id="activityModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-visual" id="modalEmoji"></div>
+        <div class="modal-body p-4 p-md-5">
+          <div class="d-flex justify-content-between align-items-start gap-3">
+            <div><span class="tag" id="modalCategory"></span>
+              <h2 class="h3 mt-3 mb-1" id="modalTitle"></h2>
+            </div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+          </div>
+          <p id="modalDescription" class="mt-3"></p>
+          <div class="row g-3 my-3">
+            <div class="col-6"><strong>Usia</strong>
+              <div class="text-secondary" id="modalAge"></div>
+            </div>
+            <div class="col-6"><strong>Waktu</strong>
+              <div class="text-secondary" id="modalTime"></div>
+            </div>
+          </div>
+          <h3 class="h6 fw-bold mt-4">Tujuan kegiatan</h3>
+          <p id="modalGoal" class="mb-3"></p>
+          <h3 class="h6 fw-bold">Perlengkapan</h3>
+          <ul class="detail-list" id="modalTools"></ul>
+          <h3 class="h6 fw-bold mt-4">Cara melakukan</h3>
+          <ol class="detail-list" id="modalSteps"></ol>
+          <div class="alert alert-success mb-0 mt-4 small">✨ Dampingi anak dengan sabar. Apresiasi usahanya dan biarkan
+            ia mencoba dengan caranya sendiri.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
