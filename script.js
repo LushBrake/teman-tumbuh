@@ -24,7 +24,7 @@ function render() {
     .toLocaleLowerCase('id');
   const results = activities.filter((activity) =>
     (activeCategory === 'Semua' || activity.category === activeCategory) &&
-    (activeAge === 'Semua' || activity.age === activeAge) &&
+    (activeAge === 'Semua' || activity.age.replace('-', '–') === activeAge) &&
     (!term ||
       `${activity.title} ${activity.category} ${activity.desc}`
         .toLocaleLowerCase('id')
